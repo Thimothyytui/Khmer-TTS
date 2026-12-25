@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edge-tts-dubbing"
+version = "0.1.0"
+description = "8-step local Edge TTS dubbing pipeline with voice lock, batching, silence splitting, tempo fitting, retry gate, and auto-ducking."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "edge-tts>=6.1.12",
+    "aiohttp>=3.9.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+edge-dub = "dubbing_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dubbing_pipeline*"]

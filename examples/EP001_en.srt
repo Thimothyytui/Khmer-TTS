@@ -1,0 +1,15 @@
+1
+00:00:00,200 --> 00:00:02,800
+[narrator]: Once upon a time, in a quiet riverside town.
+
+2
+00:00:03,000 --> 00:00:05,500
+[narrator]: Everyone knew the sound of the old iron bridge.
+
+3
+00:00:05,800 --> 00:00:08,400
+[hero]: Wait a second, do you hear those marching boots?
+
+4
+00:00:08,700 --> 00:00:11,500
+[narrator]: Nobody expected what happened three seconds later.
